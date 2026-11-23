@@ -1,0 +1,23 @@
+﻿# Data Manipulation
+pandas
+numpy
+
+# Database Connectivity
+sqlalchemy
+psycopg[binary]
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Statistical Analysis
+scipy
+statsmodels
+
+# Machine Learning
+scikit-learn
+imbalanced-learn
+
+# Jupyter Environment
+jupyterlab
+ipykernel
