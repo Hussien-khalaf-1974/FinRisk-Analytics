@@ -14,9 +14,14 @@ seaborn
 scipy
 statsmodels
 
+
 # Machine Learning
 scikit-learn
 imbalanced-learn
+joblib
+
+# Dashboard
+streamlit
 
 # Jupyter Environment
 jupyterlab

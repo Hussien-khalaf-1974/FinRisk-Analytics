@@ -40,3 +40,7 @@ Thumbs.db
 # IDE
 .vscode/*
 !.vscode/extensions.json
+
+# Local AI Assistant Configuration
+.agents/
+.claude/
